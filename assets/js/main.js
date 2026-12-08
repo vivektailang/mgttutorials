@@ -33,7 +33,7 @@ if (enquiryForm) {
       lines.push(`Question: ${message}`)
     }
 
-    const whatsappUrl = `https://wa.me/919582509011?text=${encodeURIComponent(lines.join('\n'))}`
+    const whatsappUrl = `https://wa.me/918956529964?text=${encodeURIComponent(lines.join('\n'))}`
     window.open(whatsappUrl, '_blank', 'noopener,noreferrer')
   })
 }
